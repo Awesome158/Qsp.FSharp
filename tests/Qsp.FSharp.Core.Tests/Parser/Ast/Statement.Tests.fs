@@ -283,7 +283,7 @@ let pcallProcTests =
             //         "  Expecting: identifier, integer number (32-bit, signed), prefix operator, '\"',"
             //         "  '#', '$', '\\'', '(', '_' or '{'"
             //         ""
-            //     ] |> String.concat "\r\n"
+            //     ] |> String.concat System.Environment.NewLine
             // Assert.Equal("", Left exp, runStmts input)
             let act =
                 runStmts input
@@ -304,7 +304,7 @@ let pcallProcTests =
             //         "  Note: The error occurred at the end of the input stream."
             //         "  Unknown Error(s)"
             //         ""
-            //     ] |> String.concat "\r\n"
+            //     ] |> String.concat System.Environment.NewLine
             // Assert.Equal("", Left exp, runStmts input)
             let act =
                 runStmts input
